@@ -1,4 +1,7 @@
 ﻿
+using System;
+using System.Windows.Forms;
+
 namespace Week4_CRUD_App
 {
     internal static class Program
@@ -7,7 +10,8 @@ namespace Week4_CRUD_App
         static void Main()
         {
             ApplicationConfiguration.Initialize();
-            Application.Run(new MainForm());
+
+            Application.Run(new LoginForm());
         }
     }
 }
