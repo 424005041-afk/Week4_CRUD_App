@@ -31,4 +31,4 @@ Database configuration and setup instructions will be added when the database in
 - Delete student records
 
 ## Developer
-John Carlos Malaguinio
+John Carlos Malaguinio,Carryl Mariz Patawaran,Kurt David Dela Cruz
